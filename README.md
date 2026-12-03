@@ -74,7 +74,7 @@ pip install -r requirements.txt
 pip install -e ".[dev]"
 ```
 
-*(For live local 7B inference on Apple Silicon, also install `pip install -e ".[llm]`.)*
+*(For live local 7B inference on Apple Silicon, also install `pip install -e ".[llm]"`.)*
 
 ### 2. Execute Verification Unit Tests
 ```bash
