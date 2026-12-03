@@ -1,0 +1,57 @@
+{
+  "taskbench_add_remove": {
+    "num_tools": 137,
+    "num_steps": 1200,
+    "shock_steps": [
+      400
+    ]
+  },
+  "taskbench_paraphrase": {
+    "num_tools": 103,
+    "num_steps": 1200,
+    "shock_steps": [
+      400
+    ]
+  },
+  "taskbench_confusables": {
+    "num_tools": 137,
+    "num_steps": 1200,
+    "shock_steps": [
+      400
+    ]
+  },
+  "taskbench_workload_shift": {
+    "num_tools": 103,
+    "num_steps": 1200,
+    "shock_steps": [
+      400
+    ]
+  },
+  "taskbench_combined": {
+    "num_tools": 115,
+    "num_steps": 1600,
+    "shock_steps": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "bfcl_multiturn_combined": {
+    "num_tools": 165,
+    "num_steps": 1200,
+    "shock_steps": [
+      300,
+      600,
+      900
+    ]
+  },
+  "mcpbench_combined": {
+    "num_tools": 300,
+    "num_steps": 1200,
+    "shock_steps": [
+      300,
+      600,
+      900
+    ]
+  }
+}

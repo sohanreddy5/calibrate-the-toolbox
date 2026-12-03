@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.egg-info/
+data/*
+!data/mcp_drift/
+paper/
+results/
+theory/
+scripts/verify_latex_bundle.py

@@ -1,0 +1,214 @@
+{
+  "name": "taskbench_workload_shift",
+  "regime": "workload_shift",
+  "num_tools": 103,
+  "tool_names": [
+    "dailylifeapis::get_weather",
+    "dailylifeapis::get_news_for_topic",
+    "dailylifeapis::stock_operation",
+    "dailylifeapis::book_flight",
+    "dailylifeapis::book_hotel",
+    "dailylifeapis::book_restaurant",
+    "dailylifeapis::book_car",
+    "dailylifeapis::online_shopping",
+    "dailylifeapis::send_email",
+    "dailylifeapis::send_sms",
+    "dailylifeapis::share_by_social_network",
+    "dailylifeapis::search_by_engine",
+    "dailylifeapis::apply_for_job",
+    "dailylifeapis::see_doctor_online",
+    "dailylifeapis::consult_lawyer_online",
+    "dailylifeapis::enroll_in_course",
+    "dailylifeapis::buy_insurance",
+    "dailylifeapis::online_banking",
+    "dailylifeapis::daily_bill_payment",
+    "dailylifeapis::sell_item_online",
+    "dailylifeapis::do_tax_return",
+    "dailylifeapis::apply_for_passport",
+    "dailylifeapis::pay_for_credit_card",
+    "dailylifeapis::auto_housework_by_robot",
+    "dailylifeapis::auto_driving_to_destination",
+    "dailylifeapis::deliver_package",
+    "dailylifeapis::order_food_delivery",
+    "dailylifeapis::order_taxi",
+    "dailylifeapis::play_music_by_title",
+    "dailylifeapis::play_movie_by_title",
+    "dailylifeapis::take_note",
+    "dailylifeapis::borrow_book_online",
+    "dailylifeapis::recording_audio",
+    "dailylifeapis::make_video_call",
+    "dailylifeapis::make_voice_call",
+    "dailylifeapis::organize_meeting_online",
+    "dailylifeapis::attend_meeting_online",
+    "dailylifeapis::software_management",
+    "dailylifeapis::print_document",
+    "dailylifeapis::set_alarm",
+    "huggingface::Token Classification",
+    "huggingface::Translation",
+    "huggingface::Summarization",
+    "huggingface::Question Answering",
+    "huggingface::Conversational",
+    "huggingface::Text Generation",
+    "huggingface::Sentence Similarity",
+    "huggingface::Tabular Classification",
+    "huggingface::Object Detection",
+    "huggingface::Image Classification",
+    "huggingface::Image-to-Image",
+    "huggingface::Image-to-Text",
+    "huggingface::Text-to-Image",
+    "huggingface::Text-to-Video",
+    "huggingface::Visual Question Answering",
+    "huggingface::Document Question Answering",
+    "huggingface::Image Segmentation",
+    "huggingface::Depth Estimation",
+    "huggingface::Text-to-Speech",
+    "huggingface::Automatic Speech Recognition",
+    "huggingface::Audio-to-Audio",
+    "huggingface::Audio Classification",
+    "huggingface::Image Editing",
+    "multimedia::Image Downloader",
+    "multimedia::Video Downloader",
+    "multimedia::Audio Downloader",
+    "multimedia::Text Downloader",
+    "multimedia::Text Search",
+    "multimedia::Image Search",
+    "multimedia::Image Search (by Image)",
+    "multimedia::URL Extractor",
+    "multimedia::Video Search",
+    "multimedia::Text-to-Image",
+    "multimedia::Text-to-Video",
+    "multimedia::Text-to-Audio",
+    "multimedia::Image-to-Text",
+    "multimedia::Audio-to-Text",
+    "multimedia::Video-to-Text",
+    "multimedia::Audio Noise Reduction",
+    "multimedia::Audio Effects",
+    "multimedia::Audio Splicer",
+    "multimedia::Voice Changer",
+    "multimedia::Text Summarizer",
+    "multimedia::Text Translator",
+    "multimedia::Text Sentiment Analysis",
+    "multimedia::Text Grammar Checker",
+    "multimedia::Text Simplifier",
+    "multimedia::Text Expander",
+    "multimedia::Keyword Extractor",
+    "multimedia::Text Paraphraser",
+    "multimedia::Article Spinner",
+    "multimedia::Topic Generator",
+    "multimedia::Audio-to-Image",
+    "multimedia::Image-to-Video",
+    "multimedia::Video-to-Audio",
+    "multimedia::Video-to-Image",
+    "multimedia::Image Stitcher",
+    "multimedia::Image Colorizer",
+    "multimedia::Image Style Transfer",
+    "multimedia::Video Stabilizer",
+    "multimedia::Video Speed Changer",
+    "multimedia::Video Synchronization",
+    "multimedia::Video Voiceover"
+  ],
+  "shock_steps": [
+    400
+  ],
+  "num_steps": 1200,
+  "num_cal": 400,
+  "base_graph_edges": [
+    [
+      2,
+      8
+    ],
+    [
+      38,
+      8
+    ],
+    [
+      15,
+      10
+    ],
+    [
+      7,
+      32
+    ],
+    [
+      30,
+      39
+    ],
+    [
+      60,
+      59
+    ],
+    [
+      59,
+      60
+    ],
+    [
+      58,
+      60
+    ],
+    [
+      52,
+      61
+    ],
+    [
+      97,
+      63
+    ],
+    [
+      88,
+      71
+    ],
+    [
+      80,
+      74
+    ],
+    [
+      98,
+      75
+    ],
+    [
+      79,
+      78
+    ],
+    [
+      67,
+      83
+    ],
+    [
+      89,
+      85
+    ],
+    [
+      75,
+      92
+    ],
+    [
+      79,
+      92
+    ],
+    [
+      69,
+      96
+    ],
+    [
+      98,
+      96
+    ],
+    [
+      63,
+      97
+    ],
+    [
+      69,
+      97
+    ],
+    [
+      75,
+      98
+    ]
+  ],
+  "base_graph_weights": null,
+  "metadata": {
+    "source": "TaskBench-pooled",
+    "regime": "workload_shift"
+  }
+}
