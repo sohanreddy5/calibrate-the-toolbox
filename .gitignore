@@ -6,7 +6,7 @@ __pycache__/
 *.egg-info/
 data/*
 !data/mcp_drift/
+results/scores_cache/
 paper/
-results/
 theory/
 scripts/verify_latex_bundle.py

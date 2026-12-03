@@ -1,0 +1,11 @@
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+pytest>=8.0
+# Optional for full real-benchmark retrieval scoring (TaskBench, ToolHop, BFCL, LiveMCPBench, MCP-Bench):
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+torch>=2.2
+# Optional for Apple Silicon local 7B agent execution (Qwen2.5-7B-Instruct-4bit):
+# mlx>=0.20
+# mlx-lm>=0.20

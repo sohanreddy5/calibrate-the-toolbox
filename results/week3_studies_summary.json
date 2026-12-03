@@ -1,0 +1,854 @@
+{
+  "exp3_1_mcp_drift": {
+    "taskbench_add_remove": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.1366666666666667,
+        "pre_shock_miss": 0.115,
+        "max_peak_overshoot": 0.09999999999999999,
+        "mean_recovery_latency": 62.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 1924.2399114418033,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.10583333333333333,
+        "pre_shock_miss": 0.11791666666666667,
+        "max_peak_overshoot": 0.08500000000000002,
+        "mean_recovery_latency": 70.83333333333333,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2770.092776030435,
+        "cond_ipw_var": 1.3943937729545752,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.10180555555555555,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.11166666666666668,
+        "mean_recovery_latency": 60.5,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2890.848982348442,
+        "cond_ipw_var": 1.326069386907914,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.0936111111111111,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.12833333333333333,
+        "mean_recovery_latency": 89.33333333333333,
+        "audit_rate": 0.059722222222222225,
+        "excess_audit_rate": 0.004166666666666668,
+        "net_tokens": 2934.3541796573004,
+        "cond_ipw_var": 1.2120872044871258,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.09694444444444444,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.12333333333333334,
+        "mean_recovery_latency": 89.16666666666667,
+        "audit_rate": 0.059444444444444446,
+        "excess_audit_rate": 0.003750000000000001,
+        "net_tokens": 2900.7075276385417,
+        "cond_ipw_var": 1.2367231328632142,
+        "shock_steps": [
+          400
+        ]
+      }
+    },
+    "taskbench_paraphrase": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.12749999999999997,
+        "pre_shock_miss": 0.115,
+        "max_peak_overshoot": 0.07999999999999997,
+        "mean_recovery_latency": 191.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 1931.0260071086884,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.11708333333333333,
+        "pre_shock_miss": 0.11791666666666667,
+        "max_peak_overshoot": 0.09833333333333334,
+        "mean_recovery_latency": 71.33333333333333,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2580.203807260725,
+        "cond_ipw_var": 1.4660488080767415,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.09305555555555556,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.08999999999999998,
+        "mean_recovery_latency": 65.33333333333333,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2844.8522504297894,
+        "cond_ipw_var": 1.2055414395755832,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.09916666666666667,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.09499999999999999,
+        "mean_recovery_latency": 91.0,
+        "audit_rate": 0.059722222222222225,
+        "excess_audit_rate": 0.004166666666666668,
+        "net_tokens": 2718.67397550159,
+        "cond_ipw_var": 1.2569247400052421,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.1025,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.12000000000000001,
+        "mean_recovery_latency": 88.66666666666667,
+        "audit_rate": 0.05958333333333334,
+        "excess_audit_rate": 0.003750000000000001,
+        "net_tokens": 2731.1544068241124,
+        "cond_ipw_var": 1.2686172525239698,
+        "shock_steps": [
+          400
+        ]
+      }
+    },
+    "taskbench_confusables": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.09250000000000001,
+        "pre_shock_miss": 0.115,
+        "max_peak_overshoot": 0.0,
+        "mean_recovery_latency": 31.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 2487.997364823023,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.12097222222222222,
+        "pre_shock_miss": 0.11791666666666667,
+        "max_peak_overshoot": 0.18166666666666667,
+        "mean_recovery_latency": 35.5,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2955.7908086352877,
+        "cond_ipw_var": 1.5079329443662655,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.11111111111111112,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.14333333333333334,
+        "mean_recovery_latency": 30.333333333333332,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2859.1750994438594,
+        "cond_ipw_var": 1.4035475580188586,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.1272222222222222,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.19999999999999998,
+        "mean_recovery_latency": 77.83333333333333,
+        "audit_rate": 0.059722222222222225,
+        "excess_audit_rate": 0.004166666666666668,
+        "net_tokens": 2818.246488361359,
+        "cond_ipw_var": 1.5272573416476323,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.1125,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.19833333333333333,
+        "mean_recovery_latency": 33.0,
+        "audit_rate": 0.059444444444444446,
+        "excess_audit_rate": 0.003750000000000001,
+        "net_tokens": 2988.0801798836387,
+        "cond_ipw_var": 1.372435769965338,
+        "shock_steps": [
+          400
+        ]
+      }
+    },
+    "taskbench_workload_shift": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.10833333333333335,
+        "pre_shock_miss": 0.0825,
+        "max_peak_overshoot": 0.07999999999999997,
+        "mean_recovery_latency": 30.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 2158.2247788778946,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.11805555555555557,
+        "pre_shock_miss": 0.10041666666666667,
+        "max_peak_overshoot": 0.13000000000000003,
+        "mean_recovery_latency": 30.166666666666668,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2764.925934122403,
+        "cond_ipw_var": 1.4407441790488404,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.12458333333333334,
+        "pre_shock_miss": 0.09291666666666666,
+        "max_peak_overshoot": 0.13,
+        "mean_recovery_latency": 30.166666666666668,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2671.3624911016886,
+        "cond_ipw_var": 1.5140800831991974,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.12458333333333334,
+        "pre_shock_miss": 0.09291666666666666,
+        "max_peak_overshoot": 0.13,
+        "mean_recovery_latency": 30.166666666666668,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2671.3624911016886,
+        "cond_ipw_var": 1.5140800831991974,
+        "shock_steps": [
+          400
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.12458333333333334,
+        "pre_shock_miss": 0.09291666666666666,
+        "max_peak_overshoot": 0.13,
+        "mean_recovery_latency": 30.166666666666668,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 2671.3624911016886,
+        "cond_ipw_var": 1.5140800831991974,
+        "shock_steps": [
+          400
+        ]
+      }
+    },
+    "taskbench_combined": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.139375,
+        "pre_shock_miss": 0.115,
+        "max_peak_overshoot": 0.18000000000000002,
+        "mean_recovery_latency": 147.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 2150.136379675865,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          400,
+          800,
+          1200
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.11270833333333334,
+        "pre_shock_miss": 0.11791666666666667,
+        "max_peak_overshoot": 0.20833333333333337,
+        "mean_recovery_latency": 58.5,
+        "audit_rate": 0.060104166666666674,
+        "excess_audit_rate": 0.0029166666666666694,
+        "net_tokens": 3041.1715891202293,
+        "cond_ipw_var": 1.386289803720584,
+        "shock_steps": [
+          400,
+          800,
+          1200
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.08635416666666668,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.15333333333333335,
+        "mean_recovery_latency": 49.555555555555564,
+        "audit_rate": 0.060104166666666674,
+        "excess_audit_rate": 0.0029166666666666694,
+        "net_tokens": 3354.7381793308255,
+        "cond_ipw_var": 1.098238276185908,
+        "shock_steps": [
+          400,
+          800,
+          1200
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.10031249999999999,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.2066666666666667,
+        "mean_recovery_latency": 60.666666666666664,
+        "audit_rate": 0.06583333333333334,
+        "excess_audit_rate": 0.005937500000000001,
+        "net_tokens": 3160.894061824481,
+        "cond_ipw_var": 1.221975075149652,
+        "shock_steps": [
+          400,
+          800,
+          1200
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.100625,
+        "pre_shock_miss": 0.08083333333333333,
+        "max_peak_overshoot": 0.20000000000000004,
+        "mean_recovery_latency": 57.333333333333336,
+        "audit_rate": 0.06552083333333332,
+        "excess_audit_rate": 0.005625000000000001,
+        "net_tokens": 3162.202872125705,
+        "cond_ipw_var": 1.2175650842123484,
+        "shock_steps": [
+          400,
+          800,
+          1200
+        ]
+      }
+    },
+    "bfcl_multiturn_combined": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.1525,
+        "pre_shock_miss": 0.14333333333333334,
+        "max_peak_overshoot": 0.16,
+        "mean_recovery_latency": 120.33333333333333,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 8617.778958384197,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.07944444444444444,
+        "pre_shock_miss": 0.08166666666666667,
+        "max_peak_overshoot": 0.12333333333333334,
+        "mean_recovery_latency": 42.55555555555556,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 16120.545073568559,
+        "cond_ipw_var": 1.0682659861534034,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.07875,
+        "pre_shock_miss": 0.08777777777777777,
+        "max_peak_overshoot": 0.11,
+        "mean_recovery_latency": 38.94444444444445,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 15231.492661454942,
+        "cond_ipw_var": 1.081783431424731,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.07694444444444444,
+        "pre_shock_miss": 0.08777777777777777,
+        "max_peak_overshoot": 0.10333333333333333,
+        "mean_recovery_latency": 40.83333333333333,
+        "audit_rate": 0.06236111111111112,
+        "excess_audit_rate": 0.005000000000000001,
+        "net_tokens": 15929.865431399876,
+        "cond_ipw_var": 1.0173129226526578,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.07388888888888889,
+        "pre_shock_miss": 0.08777777777777777,
+        "max_peak_overshoot": 0.11166666666666665,
+        "mean_recovery_latency": 43.77777777777778,
+        "audit_rate": 0.06277777777777778,
+        "excess_audit_rate": 0.0055555555555555575,
+        "net_tokens": 16408.524313089583,
+        "cond_ipw_var": 0.9626795801110313,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      }
+    },
+    "mcpbench_combined": {
+      "Fixed Offline CRC": {
+        "overall_miss": 0.11416666666666665,
+        "pre_shock_miss": 0.13333333333333333,
+        "max_peak_overshoot": 0.08000000000000002,
+        "mean_recovery_latency": 48.0,
+        "audit_rate": 0.0,
+        "excess_audit_rate": 0.0,
+        "net_tokens": 23115.99649985949,
+        "cond_ipw_var": 0.0,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Pointwise IPW-ACI": {
+        "overall_miss": 0.12944444444444445,
+        "pre_shock_miss": 0.14333333333333334,
+        "max_peak_overshoot": 0.19000000000000003,
+        "mean_recovery_latency": 63.00000000000001,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 24123.400939910673,
+        "cond_ipw_var": 1.3430959927643424,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Curve-Tracked (No Trigger)": {
+        "overall_miss": 0.14541666666666667,
+        "pre_shock_miss": 0.15722222222222224,
+        "max_peak_overshoot": 0.22666666666666668,
+        "mean_recovery_latency": 70.72222222222221,
+        "audit_rate": 0.055694444444444456,
+        "excess_audit_rate": 0.00263888888888889,
+        "net_tokens": 23404.230575396225,
+        "cond_ipw_var": 1.4896911655692522,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Ours (Exp Hash Trigger)": {
+        "overall_miss": 0.1348611111111111,
+        "pre_shock_miss": 0.15722222222222224,
+        "max_peak_overshoot": 0.17833333333333337,
+        "mean_recovery_latency": 71.94444444444444,
+        "audit_rate": 0.06236111111111112,
+        "excess_audit_rate": 0.005000000000000001,
+        "net_tokens": 23874.60344029956,
+        "cond_ipw_var": 1.3830600662648316,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      },
+      "Ours (Thm3 Optimal sigma_t)": {
+        "overall_miss": 0.14930555555555555,
+        "pre_shock_miss": 0.15722222222222224,
+        "max_peak_overshoot": 0.19500000000000006,
+        "mean_recovery_latency": 68.66666666666667,
+        "audit_rate": 0.06597222222222222,
+        "excess_audit_rate": 0.007222222222222223,
+        "net_tokens": 22798.458793093363,
+        "cond_ipw_var": 1.5226374351096725,
+        "shock_steps": [
+          300,
+          600,
+          900
+        ]
+      }
+    }
+  },
+  "exp3_2_fractional": {
+    "taskbench_pooled": {
+      "chain": {
+        "0.05": {
+          "chain_miss": 0.052121212121212124,
+          "frac_miss": 0.020634439634439637,
+          "net_tokens": 2144.4074641148327,
+          "sav_vs_fix_raw_pct": 31.074295374982043
+        },
+        "0.10": {
+          "chain_miss": 0.13696969696969696,
+          "frac_miss": 0.05618903318903319,
+          "net_tokens": 1352.951132376396,
+          "sav_vs_fix_raw_pct": 37.82794821166292
+        }
+      },
+      "frac": {
+        "0.05": {
+          "chain_miss": 0.14222222222222222,
+          "frac_miss": 0.05799470899470899,
+          "net_tokens": 1299.013418394471,
+          "sav_vs_fix_raw_pct": 38.711922204027246
+        },
+        "0.10": {
+          "chain_miss": 0.27151515151515154,
+          "frac_miss": 0.128984126984127,
+          "net_tokens": 851.9005422647527,
+          "sav_vs_fix_raw_pct": 31.512665933673244
+        }
+      }
+    },
+    "toolhop": {
+      "chain": {
+        "0.05": {
+          "chain_miss": 0.03282674772036474,
+          "frac_miss": 0.00859313938341294,
+          "net_tokens": 159390.48568229083,
+          "sav_vs_fix_raw_pct": 9.446532768329874
+        },
+        "0.10": {
+          "chain_miss": 0.10091185410334347,
+          "frac_miss": 0.026490085395860473,
+          "net_tokens": 105428.99568069109,
+          "sav_vs_fix_raw_pct": 15.041591827929036
+        }
+      },
+      "frac": {
+        "0.05": {
+          "chain_miss": 0.10030395136778117,
+          "frac_miss": 0.026957591547257197,
+          "net_tokens": 100793.92353223484,
+          "sav_vs_fix_raw_pct": 19.59870985077575
+        },
+        "0.10": {
+          "chain_miss": 0.2984802431610942,
+          "frac_miss": 0.08939209726443768,
+          "net_tokens": 53899.46936490162,
+          "sav_vs_fix_raw_pct": 31.876114330601524
+        }
+      }
+    },
+    "bfcl_multiturn": {
+      "chain": {
+        "0.05": {
+          "chain_miss": 0.02727272727272727,
+          "frac_miss": 0.00622334455667789,
+          "net_tokens": 8949.089845826686,
+          "sav_vs_fix_raw_pct": 56.3563097446883
+        },
+        "0.10": {
+          "chain_miss": 0.05454545454545454,
+          "frac_miss": 0.011377264710598044,
+          "net_tokens": 6654.461456671983,
+          "sav_vs_fix_raw_pct": 60.921163480801525
+        }
+      },
+      "frac": {
+        "0.05": {
+          "chain_miss": 0.043434343434343436,
+          "frac_miss": 0.009202340869007534,
+          "net_tokens": 6597.76687931951,
+          "sav_vs_fix_raw_pct": 61.59639750527586
+        },
+        "0.10": {
+          "chain_miss": 0.2393939393939394,
+          "frac_miss": 0.054355860189193514,
+          "net_tokens": 4018.829877724615,
+          "sav_vs_fix_raw_pct": 50.82338934791129
+        }
+      }
+    },
+    "livemcpbench": {
+      "chain": {
+        "0.05": {
+          "chain_miss": 0.02,
+          "frac_miss": 0.00871111111111111,
+          "net_tokens": 79504.18315789475,
+          "sav_vs_fix_raw_pct": 16.555018374385956
+        },
+        "0.10": {
+          "chain_miss": 0.037333333333333336,
+          "frac_miss": 0.013990476190476189,
+          "net_tokens": 69989.59719298247,
+          "sav_vs_fix_raw_pct": 23.211958165600578
+        }
+      },
+      "frac": {
+        "0.05": {
+          "chain_miss": 0.034666666666666665,
+          "frac_miss": 0.012504761904761904,
+          "net_tokens": 74357.56000000001,
+          "sav_vs_fix_raw_pct": 19.976592368193025
+        },
+        "0.10": {
+          "chain_miss": 0.09333333333333334,
+          "frac_miss": 0.04274285714285714,
+          "net_tokens": 58362.50140350878,
+          "sav_vs_fix_raw_pct": 24.938445877433935
+        }
+      }
+    },
+    "mcpbench": {
+      "chain": {
+        "0.05": {
+          "chain_miss": 0.011904761904761904,
+          "frac_miss": 0.001375395437895438,
+          "net_tokens": 21981.15582706767,
+          "sav_vs_fix_raw_pct": 32.581863170106516
+        },
+        "0.10": {
+          "chain_miss": 0.04523809523809523,
+          "frac_miss": 0.006705042642542644,
+          "net_tokens": 18843.44949874687,
+          "sav_vs_fix_raw_pct": 37.56462149287009
+        }
+      },
+      "frac": {
+        "0.05": {
+          "chain_miss": 0.06071428571428572,
+          "frac_miss": 0.00821744227994228,
+          "net_tokens": 17490.39060150376,
+          "sav_vs_fix_raw_pct": 40.35319029450621
+        },
+        "0.10": {
+          "chain_miss": 0.22142857142857145,
+          "frac_miss": 0.04573754757495359,
+          "net_tokens": 8770.462656641606,
+          "sav_vs_fix_raw_pct": 55.31582557546418
+        }
+      }
+    }
+  },
+  "exp3_3_zero_label": {
+    "taskbench_pooled": {
+      "Prior Only (G_io)": {
+        "miss_rate": 0.11840000000000002,
+        "net_tokens": 1773.8906245614035,
+        "sav_vs_fix_hyb_pct": 0.008573539050604762,
+        "sav_vs_fix_raw_pct": 21.764792418529645,
+        "avg_graph_edges": 172.0
+      },
+      "Streaming Scorer (Static G_io)": {
+        "miss_rate": 0.11413333333333334,
+        "net_tokens": 1902.8450105263157,
+        "sav_vs_fix_hyb_pct": -5.359695130294795,
+        "sav_vs_fix_raw_pct": 16.46601690077928,
+        "avg_graph_edges": 172.0
+      },
+      "Streaming Scorer + Online G_bi": {
+        "miss_rate": 0.10906666666666667,
+        "net_tokens": 1921.6224280701754,
+        "sav_vs_fix_hyb_pct": -4.546578471884577,
+        "sav_vs_fix_raw_pct": 17.638024418933284,
+        "avg_graph_edges": 181.6
+      }
+    },
+    "bfcl_multiturn": {
+      "Prior Only (G_io)": {
+        "miss_rate": 0.08466666666666668,
+        "net_tokens": 12450.030175438596,
+        "sav_vs_fix_hyb_pct": -0.9892338607990103,
+        "sav_vs_fix_raw_pct": 9.302740354216798,
+        "avg_graph_edges": 126.0
+      },
+      "Streaming Scorer (Static G_io)": {
+        "miss_rate": 0.05533333333333333,
+        "net_tokens": 15858.83859649123,
+        "sav_vs_fix_hyb_pct": -7.824326206059418,
+        "sav_vs_fix_raw_pct": 0.25023133142567655,
+        "avg_graph_edges": 126.0
+      },
+      "Streaming Scorer + Online G_bi": {
+        "miss_rate": 0.06666666666666668,
+        "net_tokens": 14563.91438596491,
+        "sav_vs_fix_hyb_pct": -6.243840279456547,
+        "sav_vs_fix_raw_pct": 5.156091870764956,
+        "avg_graph_edges": 193.0
+      }
+    },
+    "mcpbench": {
+      "Prior Only (G_io)": {
+        "miss_rate": 0.13954802259887006,
+        "net_tokens": 24335.611567053224,
+        "sav_vs_fix_hyb_pct": 0.4500448734459317,
+        "sav_vs_fix_raw_pct": 0.6913973076177693,
+        "avg_graph_edges": 346.0
+      },
+      "Streaming Scorer (Static G_io)": {
+        "miss_rate": 0.11073446327683614,
+        "net_tokens": 14678.632827832294,
+        "sav_vs_fix_hyb_pct": 44.450001742652624,
+        "sav_vs_fix_raw_pct": 43.71098070718381,
+        "avg_graph_edges": 346.0
+      },
+      "Streaming Scorer + Online G_bi": {
+        "miss_rate": 0.10338983050847457,
+        "net_tokens": 14402.097145405889,
+        "sav_vs_fix_hyb_pct": 46.42309617942318,
+        "sav_vs_fix_raw_pct": 45.89360275466235,
+        "avg_graph_edges": 543.6
+      }
+    },
+    "toolhop": {
+      "Prior Only (G_io)": {
+        "miss_rate": 0.15220883534136548,
+        "net_tokens": 112061.07038681039,
+        "sav_vs_fix_hyb_pct": -18.143017489080428,
+        "sav_vs_fix_raw_pct": -4.120064278787483,
+        "avg_graph_edges": 698.0
+      },
+      "Streaming Scorer (Static G_io)": {
+        "miss_rate": 0.12771084337349398,
+        "net_tokens": 113412.14711477488,
+        "sav_vs_fix_hyb_pct": -10.694657271547992,
+        "sav_vs_fix_raw_pct": 3.41228165652232,
+        "avg_graph_edges": 698.0
+      },
+      "Streaming Scorer + Online G_bi": {
+        "miss_rate": 0.12168674698795182,
+        "net_tokens": 113957.32170788417,
+        "sav_vs_fix_hyb_pct": -8.236879865327463,
+        "sav_vs_fix_raw_pct": 4.34434801955147,
+        "avg_graph_edges": 714.8
+      }
+    }
+  },
+  "exp3_4_mode_b_escape": {
+    "taskbench_pooled": {
+      "q_esc=0.00": {
+        "miss_rate": 0.08888888888888889,
+        "task_success": 0.8373737373737374,
+        "net_tokens": 1678.606184653553,
+        "cond_ipw_var": 1.1337897969753028,
+        "escalation_rate": 0.0,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.40": {
+        "miss_rate": 0.11144781144781145,
+        "task_success": 0.8606060606060605,
+        "net_tokens": 1700.6841573631048,
+        "cond_ipw_var": 0.9051273511542699,
+        "escalation_rate": 0.04377104377104377,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.70": {
+        "miss_rate": 0.12356902356902356,
+        "task_success": 0.8912457912457913,
+        "net_tokens": 1795.7617579301789,
+        "cond_ipw_var": 0.5173918434363374,
+        "escalation_rate": 0.0925925925925926,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.90": {
+        "miss_rate": 0.11245791245791247,
+        "task_success": 0.9077441077441079,
+        "net_tokens": 1894.208435229488,
+        "cond_ipw_var": 0.2468354178782769,
+        "escalation_rate": 0.10404040404040404,
+        "full_context_ceiling": 0.92
+      }
+    },
+    "bfcl_multiturn": {
+      "q_esc=0.00": {
+        "miss_rate": 0.0462962962962963,
+        "task_success": 0.8678451178451178,
+        "net_tokens": 9346.753942938152,
+        "cond_ipw_var": 0.745756101297978,
+        "escalation_rate": 0.0,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.40": {
+        "miss_rate": 0.06228956228956229,
+        "task_success": 0.8846801346801346,
+        "net_tokens": 8225.172780435938,
+        "cond_ipw_var": 0.5859845623539073,
+        "escalation_rate": 0.025252525252525252,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.70": {
+        "miss_rate": 0.10353535353535354,
+        "task_success": 0.8762626262626262,
+        "net_tokens": 8360.924153818889,
+        "cond_ipw_var": 0.5779888920760935,
+        "escalation_rate": 0.06818181818181818,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.90": {
+        "miss_rate": 0.07575757575757576,
+        "task_success": 0.8939393939393939,
+        "net_tokens": 6849.082491582492,
+        "cond_ipw_var": 0.2616937652383782,
+        "escalation_rate": 0.062289562289562284,
+        "full_context_ceiling": 0.92
+      }
+    },
+    "mcpbench": {
+      "q_esc=0.00": {
+        "miss_rate": 0.057539682539682536,
+        "task_success": 0.8621031746031745,
+        "net_tokens": 18619.953320802004,
+        "cond_ipw_var": 0.8984276483131532,
+        "escalation_rate": 0.0,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.40": {
+        "miss_rate": 0.12202380952380952,
+        "task_success": 0.8432539682539684,
+        "net_tokens": 15799.243943191314,
+        "cond_ipw_var": 1.0176204886131182,
+        "escalation_rate": 0.0496031746031746,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.70": {
+        "miss_rate": 0.0853174603174603,
+        "task_success": 0.8918650793650794,
+        "net_tokens": 17690.95572263993,
+        "cond_ipw_var": 0.3763043390435414,
+        "escalation_rate": 0.06547619047619048,
+        "full_context_ceiling": 0.92
+      },
+      "q_esc=0.90": {
+        "miss_rate": 0.10019841269841269,
+        "task_success": 0.905753968253968,
+        "net_tokens": 17373.982612781958,
+        "cond_ipw_var": 0.2494415957464924,
+        "escalation_rate": 0.09027777777777779,
+        "full_context_ceiling": 0.92
+      }
+    }
+  },
+  "elapsed_sec": 176.98545169830322
+}

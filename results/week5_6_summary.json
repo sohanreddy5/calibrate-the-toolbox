@@ -1,0 +1,946 @@
+{
+  "study5_1_cost_accounting": {
+    "taskbench_pooled": {
+      "num_tools": 103,
+      "graph_edges": 6,
+      "weighted_dijkstra": false,
+      "prop_ms_per_query": 0.012508539948612452,
+      "router_step_ms_per_query": 0.048950000054901466,
+      "full_tokens": 5787.526315789473,
+      "selected_tokens": 1646.715661881978,
+      "net_tokens_p06": 1815.5544922913346,
+      "eq_fix_tokens": 2774.1090909090904,
+      "est_audit_tokens": 4460.69616870459,
+      "p_break_even_0pct": 0.40064009906738896,
+      "p_break_even_30pct": 0.10489081251229564,
+      "usd_per_1k_q_full_at_030": 1.7362578947368421,
+      "usd_per_1k_q_fix_at_030": 0.832232727272727,
+      "usd_per_1k_q_ours_at_030": 0.5446663476874003,
+      "usd_per_1k_q_ours_at_300": 5.446663476874003,
+      "usd_per_1k_q_fix_at_300": 8.322327272727271
+    },
+    "toolhop": {
+      "num_tools": 622,
+      "graph_edges": 149,
+      "weighted_dijkstra": false,
+      "prop_ms_per_query": 0.2798445799271576,
+      "router_step_ms_per_query": 0.5033570849627722,
+      "full_tokens": 228579.73684210528,
+      "selected_tokens": 103854.64597664373,
+      "net_tokens_p06": 108536.60990241561,
+      "eq_fix_tokens": 138589.33634618466,
+      "est_audit_tokens": 181887.37807284173,
+      "p_break_even_0pct": 0.4451297479462892,
+      "p_break_even_30pct": 0.0,
+      "usd_per_1k_q_full_at_030": 68.57392105263158,
+      "usd_per_1k_q_fix_at_030": 41.5768009038554,
+      "usd_per_1k_q_ours_at_030": 32.56098297072468,
+      "usd_per_1k_q_ours_at_300": 325.60982970724683,
+      "usd_per_1k_q_fix_at_300": 415.768009038554
+    },
+    "bfcl_multiturn": {
+      "num_tools": 153,
+      "graph_edges": 199,
+      "weighted_dijkstra": true,
+      "prop_ms_per_query": 0.14722166495630518,
+      "router_step_ms_per_query": 0.05163895504665561,
+      "full_tokens": 28684.21052631579,
+      "selected_tokens": 7402.394205209996,
+      "net_tokens_p06": 8034.2648856990945,
+      "eq_fix_tokens": 15599.088383838389,
+      "est_audit_tokens": 17933.572213361655,
+      "p_break_even_0pct": 0.7783264296058562,
+      "p_break_even_30pct": 0.33395766938461846,
+      "usd_per_1k_q_full_at_030": 8.605263157894736,
+      "usd_per_1k_q_fix_at_030": 4.679726515151517,
+      "usd_per_1k_q_ours_at_030": 2.410279465709728,
+      "usd_per_1k_q_ours_at_300": 24.102794657097284,
+      "usd_per_1k_q_fix_at_300": 46.79726515151517
+    },
+    "livemcpbench": {
+      "num_tools": 525,
+      "graph_edges": 83,
+      "weighted_dijkstra": false,
+      "prop_ms_per_query": 0.19864722206774685,
+      "router_step_ms_per_query": 0.3771180555405509,
+      "full_tokens": 106957.89473684212,
+      "selected_tokens": 53965.60368421053,
+      "net_tokens_p06": 55861.078596491236,
+      "eq_fix_tokens": 82081.30649122805,
+      "est_audit_tokens": 85556.85222222237,
+      "p_break_even_0pct": 0.8899839071946649,
+      "p_break_even_30pct": 0.11051512748691199,
+      "usd_per_1k_q_full_at_030": 32.08736842105264,
+      "usd_per_1k_q_fix_at_030": 24.624391947368416,
+      "usd_per_1k_q_ours_at_030": 16.75832357894737,
+      "usd_per_1k_q_ours_at_300": 167.58323578947372,
+      "usd_per_1k_q_fix_at_300": 246.2439194736842
+    },
+    "mcpbench": {
+      "num_tools": 298,
+      "graph_edges": 385,
+      "weighted_dijkstra": true,
+      "prop_ms_per_query": 0.2969269799806251,
+      "router_step_ms_per_query": 0.3787326732521305,
+      "full_tokens": 34325.73684210527,
+      "selected_tokens": 16553.926848370927,
+      "net_tokens_p06": 17129.017387218046,
+      "eq_fix_tokens": 28346.397211779444,
+      "est_audit_tokens": 26138.769162489585,
+      "p_break_even_0pct": 1.0,
+      "p_break_even_30pct": 0.3430991446808239,
+      "usd_per_1k_q_full_at_030": 10.297721052631582,
+      "usd_per_1k_q_fix_at_030": 8.503919163533833,
+      "usd_per_1k_q_ours_at_030": 5.138705216165414,
+      "usd_per_1k_q_ours_at_300": 51.38705216165415,
+      "usd_per_1k_q_fix_at_300": 85.03919163533834
+    }
+  },
+  "study5_2_per_server": {
+    "bfcl_multiturn": {
+      "servers": [
+        {
+          "server_id": 10,
+          "server_name": "vehicle_control",
+          "n_queries": 150,
+          "global_miss": 0.10624453427448277,
+          "mondrian_miss": 0.10062828508461165
+        },
+        {
+          "server_id": 8,
+          "server_name": "trading_bot",
+          "n_queries": 150,
+          "global_miss": 0.09009267768779311,
+          "mondrian_miss": 0.09748439501302107
+        },
+        {
+          "server_id": 9,
+          "server_name": "travel_booking",
+          "n_queries": 150,
+          "global_miss": 0.08853594026254433,
+          "mondrian_miss": 0.12585962308338877
+        },
+        {
+          "server_id": 0,
+          "server_name": "gorilla_file_system",
+          "n_queries": 150,
+          "global_miss": 0.060862105711849954,
+          "mondrian_miss": 0.06512273931311655
+        }
+      ],
+      "global_worst": 0.10624453427448277,
+      "mondrian_worst": 0.12585962308338877,
+      "global_top3_rare_mean": 0.09495771740827341,
+      "mondrian_top3_rare_mean": 0.10799076772700716
+    },
+    "mcpbench": {
+      "servers": [
+        {
+          "server_id": 19,
+          "server_name": "Medical Calculator",
+          "n_queries": 4,
+          "global_miss": 0.25148809523809523,
+          "mondrian_miss": 0.2088293650793651
+        },
+        {
+          "server_id": 14,
+          "server_name": "Math MCP",
+          "n_queries": 5,
+          "global_miss": 0.1875,
+          "mondrian_miss": 0.27604166666666663
+        },
+        {
+          "server_id": 5,
+          "server_name": "BioMCP",
+          "n_queries": 8,
+          "global_miss": 0.18555410018258314,
+          "mondrian_miss": 0.24062375962530763
+        },
+        {
+          "server_id": 4,
+          "server_name": "Bibliomantic",
+          "n_queries": 2,
+          "global_miss": 0.17916666666666667,
+          "mondrian_miss": 0.15833333333333333
+        },
+        {
+          "server_id": 16,
+          "server_name": "OSINT Intelligence",
+          "n_queries": 1,
+          "global_miss": 0.14285714285714285,
+          "mondrian_miss": 0.14285714285714285
+        },
+        {
+          "server_id": 13,
+          "server_name": "Hugging Face",
+          "n_queries": 6,
+          "global_miss": 0.11886724386724387,
+          "mondrian_miss": 0.10700757575757575
+        },
+        {
+          "server_id": 2,
+          "server_name": "Wikipedia",
+          "n_queries": 4,
+          "global_miss": 0.11597222222222221,
+          "mondrian_miss": 0.23472222222222222
+        },
+        {
+          "server_id": 3,
+          "server_name": "Google Maps",
+          "n_queries": 6,
+          "global_miss": 0.05909090909090909,
+          "mondrian_miss": 0.09242424242424242
+        },
+        {
+          "server_id": 26,
+          "server_name": "Weather Data",
+          "n_queries": 3,
+          "global_miss": 0.03869047619047619,
+          "mondrian_miss": 0.048611111111111105
+        },
+        {
+          "server_id": 0,
+          "server_name": "OpenAPI Explorer",
+          "n_queries": 4,
+          "global_miss": 0.03571428571428571,
+          "mondrian_miss": 0.017857142857142856
+        },
+        {
+          "server_id": 20,
+          "server_name": "Metropolitan Museum",
+          "n_queries": 6,
+          "global_miss": 0.026190476190476188,
+          "mondrian_miss": 0.008928571428571428
+        },
+        {
+          "server_id": 25,
+          "server_name": "Scientific Computing",
+          "n_queries": 5,
+          "global_miss": 0.025,
+          "mondrian_miss": 0.03888888888888889
+        },
+        {
+          "server_id": 22,
+          "server_name": "NASA Data",
+          "n_queries": 6,
+          "global_miss": 0.02291666666666667,
+          "mondrian_miss": 0.010416666666666666
+        },
+        {
+          "server_id": 24,
+          "server_name": "Paper Search",
+          "n_queries": 4,
+          "global_miss": 0.02040816326530612,
+          "mondrian_miss": 0.014285714285714287
+        },
+        {
+          "server_id": 15,
+          "server_name": "NixOS",
+          "n_queries": 4,
+          "global_miss": 0.013888888888888888,
+          "mondrian_miss": 0.013888888888888888
+        },
+        {
+          "server_id": 11,
+          "server_name": "Game Trends",
+          "n_queries": 4,
+          "global_miss": 0.011363636363636364,
+          "mondrian_miss": 0.022727272727272728
+        },
+        {
+          "server_id": 1,
+          "server_name": "Unit Converter",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 6,
+          "server_name": "Call for Papers",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 7,
+          "server_name": "Car Price Evaluator",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 8,
+          "server_name": "Context7",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 9,
+          "server_name": "DEX Paprika",
+          "n_queries": 6,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.019230769230769232
+        },
+        {
+          "server_id": 10,
+          "server_name": "FruityVice",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 12,
+          "server_name": "Huge Icons",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 17,
+          "server_name": "Reddit",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 18,
+          "server_name": "National Parks",
+          "n_queries": 5,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 21,
+          "server_name": "Movie Recommender",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 23,
+          "server_name": "OKX Exchange",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        }
+      ],
+      "global_worst": 0.25148809523809523,
+      "mondrian_worst": 0.27604166666666663,
+      "global_top3_rare_mean": 0.20818073180689278,
+      "mondrian_top3_rare_mean": 0.2418315971237798
+    },
+    "livemcpbench": {
+      "servers": [
+        {
+          "server_id": 26,
+          "server_name": "playwright",
+          "n_queries": 3,
+          "global_miss": 0.534375,
+          "mondrian_miss": 0.42946428571428574
+        },
+        {
+          "server_id": 7,
+          "server_name": "duckduckgo-search",
+          "n_queries": 1,
+          "global_miss": 0.5,
+          "mondrian_miss": 0.5
+        },
+        {
+          "server_id": 16,
+          "server_name": "mcp-github-trending",
+          "n_queries": 1,
+          "global_miss": 0.41666666666666663,
+          "mondrian_miss": 0.41666666666666663
+        },
+        {
+          "server_id": 37,
+          "server_name": "Context7",
+          "n_queries": 1,
+          "global_miss": 0.3,
+          "mondrian_miss": 0.3
+        },
+        {
+          "server_id": 36,
+          "server_name": "Ant Design Components",
+          "n_queries": 1,
+          "global_miss": 0.26666666666666666,
+          "mondrian_miss": 0.26666666666666666
+        },
+        {
+          "server_id": 6,
+          "server_name": "biomcp",
+          "n_queries": 3,
+          "global_miss": 0.25555555555555554,
+          "mondrian_miss": 0.2222222222222222
+        },
+        {
+          "server_id": 50,
+          "server_name": "web3-research-mcp",
+          "n_queries": 1,
+          "global_miss": 0.2222222222222222,
+          "mondrian_miss": 0.13888888888888887
+        },
+        {
+          "server_id": 40,
+          "server_name": "weather",
+          "n_queries": 2,
+          "global_miss": 0.15,
+          "mondrian_miss": 0.2
+        },
+        {
+          "server_id": 21,
+          "server_name": "wikipedia",
+          "n_queries": 5,
+          "global_miss": 0.12733100233100234,
+          "mondrian_miss": 0.106497668997669
+        },
+        {
+          "server_id": 51,
+          "server_name": "basic-memory",
+          "n_queries": 2,
+          "global_miss": 0.10833333333333334,
+          "mondrian_miss": 0.15
+        },
+        {
+          "server_id": 53,
+          "server_name": "12306-mcp",
+          "n_queries": 2,
+          "global_miss": 0.1,
+          "mondrian_miss": 0.075
+        },
+        {
+          "server_id": 8,
+          "server_name": "ygocdb",
+          "n_queries": 1,
+          "global_miss": 0.08333333333333333,
+          "mondrian_miss": 0.08333333333333333
+        },
+        {
+          "server_id": 10,
+          "server_name": "trends-hub",
+          "n_queries": 12,
+          "global_miss": 0.057472923159758535,
+          "mondrian_miss": 0.07165184727777271
+        },
+        {
+          "server_id": 11,
+          "server_name": "osm-mcp-server",
+          "n_queries": 7,
+          "global_miss": 0.03676470588235294,
+          "mondrian_miss": 0.007352941176470588
+        },
+        {
+          "server_id": 0,
+          "server_name": "yahoo-finance",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 1,
+          "server_name": "npm-sentinel-mcp",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 3,
+          "server_name": "opgg-mcp",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 5,
+          "server_name": "howtocook-mcp",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 9,
+          "server_name": "image-extractor",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 13,
+          "server_name": "Bazi",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 15,
+          "server_name": "met-museum",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 17,
+          "server_name": "searxng",
+          "n_queries": 4,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 18,
+          "server_name": "mcp-server-chart",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 19,
+          "server_name": "wuwa-mcp",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 20,
+          "server_name": "yfmcp",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 23,
+          "server_name": "time",
+          "n_queries": 5,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 24,
+          "server_name": "kospi-kosdaq",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 25,
+          "server_name": "mermaid-validator",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 27,
+          "server_name": "investor",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 28,
+          "server_name": "coin-flip",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 29,
+          "server_name": "youtube-transcript",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 33,
+          "server_name": "hackernews",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 38,
+          "server_name": "text-editor",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 44,
+          "server_name": "git",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 45,
+          "server_name": "painter",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 47,
+          "server_name": "word-document-server",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 48,
+          "server_name": "random-number",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 54,
+          "server_name": "shadcn-ui-server",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 61,
+          "server_name": "arxiv-mcp-server",
+          "n_queries": 3,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 63,
+          "server_name": "whois",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 64,
+          "server_name": "excel",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0625
+        },
+        {
+          "server_id": 65,
+          "server_name": "mcp-deepwiki",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 66,
+          "server_name": "music-analysis",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 67,
+          "server_name": "mcp-simple-arxiv",
+          "n_queries": 1,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        },
+        {
+          "server_id": 68,
+          "server_name": "Asset_Price_MCP",
+          "n_queries": 2,
+          "global_miss": 0.0,
+          "mondrian_miss": 0.0
+        }
+      ],
+      "global_worst": 0.534375,
+      "mondrian_worst": 0.5,
+      "global_top3_rare_mean": 0.4836805555555556,
+      "mondrian_top3_rare_mean": 0.4487103174603175
+    }
+  },
+  "study5_3_thm4_separation": {
+    "taskbench_combined": {
+      "Pointwise IPW-ACI": {
+        "0.002": {
+          "peak_overshoot": 0.10600000000000001,
+          "recovery_latency": 41.53333333333333,
+          "overall_miss": 0.105375,
+          "pre_shock_tau_std": 0.016384526668977776
+        },
+        "0.004": {
+          "peak_overshoot": 0.13800000000000004,
+          "recovery_latency": 45.0,
+          "overall_miss": 0.102375,
+          "pre_shock_tau_std": 0.02991197273019334
+        },
+        "0.008": {
+          "peak_overshoot": 0.15,
+          "recovery_latency": 40.33333333333333,
+          "overall_miss": 0.10350000000000001,
+          "pre_shock_tau_std": 0.0476717667361917
+        },
+        "0.015": {
+          "peak_overshoot": 0.166,
+          "recovery_latency": 40.66666666666667,
+          "overall_miss": 0.09275000000000001,
+          "pre_shock_tau_std": 0.06571302509262719
+        },
+        "0.030": {
+          "peak_overshoot": 0.21000000000000002,
+          "recovery_latency": 41.2,
+          "overall_miss": 0.08875000000000002,
+          "pre_shock_tau_std": 0.1416909514447351
+        },
+        "0.060": {
+          "peak_overshoot": 0.202,
+          "recovery_latency": 70.26666666666667,
+          "overall_miss": 0.095,
+          "pre_shock_tau_std": 0.25623680032002305
+        }
+      },
+      "Curve-Tracked (No Trigger)": {
+        "0.002": {
+          "peak_overshoot": 0.134,
+          "recovery_latency": 44.199999999999996,
+          "overall_miss": 0.10800000000000001,
+          "pre_shock_tau_std": 0.02551292589797653
+        },
+        "0.004": {
+          "peak_overshoot": 0.13000000000000003,
+          "recovery_latency": 43.46666666666667,
+          "overall_miss": 0.10400000000000001,
+          "pre_shock_tau_std": 0.02912867117995622
+        },
+        "0.008": {
+          "peak_overshoot": 0.15,
+          "recovery_latency": 60.266666666666666,
+          "overall_miss": 0.099625,
+          "pre_shock_tau_std": 0.04255320854315301
+        },
+        "0.015": {
+          "peak_overshoot": 0.184,
+          "recovery_latency": 62.000000000000014,
+          "overall_miss": 0.094875,
+          "pre_shock_tau_std": 0.07570807267478387
+        },
+        "0.030": {
+          "peak_overshoot": 0.21200000000000002,
+          "recovery_latency": 55.266666666666666,
+          "overall_miss": 0.097,
+          "pre_shock_tau_std": 0.12862440084469623
+        },
+        "0.060": {
+          "peak_overshoot": 0.21600000000000003,
+          "recovery_latency": 64.33333333333333,
+          "overall_miss": 0.091875,
+          "pre_shock_tau_std": 0.25959126372517105
+        }
+      },
+      "Ours (Curve + Thm3 Trigger)": {
+        "0.002": {
+          "peak_overshoot": 0.128,
+          "recovery_latency": 51.93333333333332,
+          "overall_miss": 0.10900000000000001,
+          "pre_shock_tau_std": 0.02551292589797653
+        },
+        "0.004": {
+          "peak_overshoot": 0.15999999999999998,
+          "recovery_latency": 51.333333333333336,
+          "overall_miss": 0.10075,
+          "pre_shock_tau_std": 0.02912867117995622
+        },
+        "0.008": {
+          "peak_overshoot": 0.156,
+          "recovery_latency": 66.00000000000001,
+          "overall_miss": 0.09637500000000002,
+          "pre_shock_tau_std": 0.04255320854315301
+        },
+        "0.015": {
+          "peak_overshoot": 0.196,
+          "recovery_latency": 47.0,
+          "overall_miss": 0.103625,
+          "pre_shock_tau_std": 0.07570807267478387
+        },
+        "0.030": {
+          "peak_overshoot": 0.16,
+          "recovery_latency": 54.0,
+          "overall_miss": 0.0905,
+          "pre_shock_tau_std": 0.12862440084469623
+        },
+        "0.060": {
+          "peak_overshoot": 0.20800000000000002,
+          "recovery_latency": 50.6,
+          "overall_miss": 0.09075,
+          "pre_shock_tau_std": 0.25959126372517105
+        }
+      }
+    },
+    "bfcl_multiturn_combined": {
+      "Pointwise IPW-ACI": {
+        "0.002": {
+          "peak_overshoot": 0.156,
+          "recovery_latency": 90.26666666666667,
+          "overall_miss": 0.13133333333333333,
+          "pre_shock_tau_std": 0.010447760316957138
+        },
+        "0.004": {
+          "peak_overshoot": 0.19,
+          "recovery_latency": 73.13333333333333,
+          "overall_miss": 0.135,
+          "pre_shock_tau_std": 0.018382611504889155
+        },
+        "0.008": {
+          "peak_overshoot": 0.19,
+          "recovery_latency": 63.46666666666666,
+          "overall_miss": 0.11200000000000002,
+          "pre_shock_tau_std": 0.04194234914166805
+        },
+        "0.015": {
+          "peak_overshoot": 0.268,
+          "recovery_latency": 60.4,
+          "overall_miss": 0.12350000000000001,
+          "pre_shock_tau_std": 0.06811878695543462
+        },
+        "0.030": {
+          "peak_overshoot": 0.274,
+          "recovery_latency": 68.66666666666667,
+          "overall_miss": 0.11716666666666667,
+          "pre_shock_tau_std": 0.11489991517178208
+        },
+        "0.060": {
+          "peak_overshoot": 0.27,
+          "recovery_latency": 71.66666666666666,
+          "overall_miss": 0.11983333333333335,
+          "pre_shock_tau_std": 0.23301185924628523
+        }
+      },
+      "Curve-Tracked (No Trigger)": {
+        "0.002": {
+          "peak_overshoot": 0.166,
+          "recovery_latency": 82.8,
+          "overall_miss": 0.12483333333333335,
+          "pre_shock_tau_std": 0.03373433541634332
+        },
+        "0.004": {
+          "peak_overshoot": 0.21200000000000005,
+          "recovery_latency": 84.66666666666666,
+          "overall_miss": 0.12583333333333335,
+          "pre_shock_tau_std": 0.04374955439464147
+        },
+        "0.008": {
+          "peak_overshoot": 0.248,
+          "recovery_latency": 58.73333333333333,
+          "overall_miss": 0.11483333333333334,
+          "pre_shock_tau_std": 0.060176236879941024
+        },
+        "0.015": {
+          "peak_overshoot": 0.28400000000000003,
+          "recovery_latency": 69.53333333333333,
+          "overall_miss": 0.12050000000000001,
+          "pre_shock_tau_std": 0.07566264371629125
+        },
+        "0.030": {
+          "peak_overshoot": 0.258,
+          "recovery_latency": 50.266666666666666,
+          "overall_miss": 0.11916666666666667,
+          "pre_shock_tau_std": 0.1062644324338172
+        },
+        "0.060": {
+          "peak_overshoot": 0.266,
+          "recovery_latency": 68.06666666666666,
+          "overall_miss": 0.122,
+          "pre_shock_tau_std": 0.25980093698241835
+        }
+      },
+      "Ours (Curve + Thm3 Trigger)": {
+        "0.002": {
+          "peak_overshoot": 0.19200000000000003,
+          "recovery_latency": 82.8,
+          "overall_miss": 0.12433333333333332,
+          "pre_shock_tau_std": 0.03373433541634332
+        },
+        "0.004": {
+          "peak_overshoot": 0.19000000000000003,
+          "recovery_latency": 76.13333333333334,
+          "overall_miss": 0.11483333333333334,
+          "pre_shock_tau_std": 0.04374955439464147
+        },
+        "0.008": {
+          "peak_overshoot": 0.23600000000000007,
+          "recovery_latency": 48.6,
+          "overall_miss": 0.11149999999999997,
+          "pre_shock_tau_std": 0.060176236879941024
+        },
+        "0.015": {
+          "peak_overshoot": 0.26,
+          "recovery_latency": 53.93333333333334,
+          "overall_miss": 0.1165,
+          "pre_shock_tau_std": 0.07566264371629125
+        },
+        "0.030": {
+          "peak_overshoot": 0.24,
+          "recovery_latency": 63.53333333333334,
+          "overall_miss": 0.13433333333333336,
+          "pre_shock_tau_std": 0.1062644324338172
+        },
+        "0.060": {
+          "peak_overshoot": 0.27,
+          "recovery_latency": 64.33333333333334,
+          "overall_miss": 0.13266666666666665,
+          "pre_shock_tau_std": 0.25980093698241835
+        }
+      }
+    },
+    "abrupt_delta_050": {
+      "Pointwise IPW-ACI": {
+        "0.002": {
+          "recovery_rounds": 220.0,
+          "pre_tau_std": 0.009712252847567892
+        },
+        "0.004": {
+          "recovery_rounds": 161.5,
+          "pre_tau_std": 0.016353705109089532
+        },
+        "0.008": {
+          "recovery_rounds": 99.4,
+          "pre_tau_std": 0.021550188897210037
+        },
+        "0.015": {
+          "recovery_rounds": 49.0,
+          "pre_tau_std": 0.0359758751680422
+        },
+        "0.030": {
+          "recovery_rounds": 23.4,
+          "pre_tau_std": 0.07152860691929226
+        },
+        "0.060": {
+          "recovery_rounds": 9.9,
+          "pre_tau_std": 0.1423378432092643
+        }
+      },
+      "Ours (Curve + Thm3 Trigger)": {
+        "0.002": {
+          "recovery_rounds": 4.7,
+          "pre_tau_std": 0.019314364552867884
+        },
+        "0.004": {
+          "recovery_rounds": 5.7,
+          "pre_tau_std": 0.02500346302648552
+        },
+        "0.008": {
+          "recovery_rounds": 4.4,
+          "pre_tau_std": 0.02060433193819607
+        },
+        "0.015": {
+          "recovery_rounds": 3.5,
+          "pre_tau_std": 0.034845713860900136
+        },
+        "0.030": {
+          "recovery_rounds": 0.4,
+          "pre_tau_std": 0.06849700700222101
+        },
+        "0.060": {
+          "recovery_rounds": 0.4,
+          "pre_tau_std": 0.1565438669777926
+        }
+      }
+    }
+  },
+  "elapsed_sec": 97.71519780158997
+}
